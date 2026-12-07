@@ -18,7 +18,7 @@ I build practical web applications and backend services, with experience in soft
 ## Selected work
 
 - **ShiftFill — independent project:** React, TypeScript, TanStack Start, Supabase. Facility and clinician workflows for shift discovery, applications, offers, and coordination. [Source](https://github.com/AmonCheruiyot/shiftfill) · [Live app](https://shiftfills.netlify.app/)
-- **Shiftfill — Actriv Kenya interview hackathon MVP:** A separate demo showing facility/provider entry points and staffing workflows. No verified source repository is currently linked. [Demo](https://amon-kiprotich-shiftnex.lovable.app/)
+- **ShiftNex — Actriv Kenya interview hackathon MVP:** A separate demo showing facility/provider entry points and staffing workflows. No verified source repository is currently linked. [Demo](https://amon-kiprotich-shiftnex.lovable.app/)
 - **Korvexa — paper-trading workspace:** TypeScript platform with a separate web app, operational console, Firebase services, and documented tests. Customer flows still include local/demo functionality; balances and trades are simulated. [Repository](https://github.com/AmonCheruiyot/korvexa-platform)
 - **Cal.com booking QA suite:** Playwright/Passmark regression coverage for booking flows, edge cases, and state consistency. It can mutate booking state; use only a dedicated staging event. [Repository](https://github.com/AmonCheruiyot/calcom-passmark-tests)
 - **RecipeHaven — collaborative project:** React client and Flask API documented across repositories with multiple contributors. [Client](https://github.com/AmonCheruiyot/my-client) · [API](https://github.com/AmonCheruiyot/recipe-haven-app)
